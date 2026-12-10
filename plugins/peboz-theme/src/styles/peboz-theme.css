@@ -1,0 +1,201 @@
+/* =====================================================================
+ * PEBOZ Studio V1 Monochrome Visual Refinement Tokens
+ * 严格遵循 docs/ARCHITECTURE-V1.md 第 5.1 节：
+ * - 不修改上游 packages/workbench 任何文件
+ * - 浅色默认纸白 (#FAFAFA / #FFFFFF / #111111)
+ * - 深色绒面炭黑 (#0E0E0F / #171719 / #F5F5F7)
+ * - 极细描边 + 轻度毛玻璃悬浮层 + 语义微提示
+ * ===================================================================== */
+
+:root[data-peboz-theme="monochrome"] {
+    /* PEBOZ 语义令牌（浅色纸白） */
+    --peboz-bg: #fafafa;
+    --peboz-card: #ffffff;
+    --peboz-surface: #f2f2f3;
+    --peboz-surface-hover: #ebebed;
+    --peboz-border: rgba(0, 0, 0, 0.07);
+    --peboz-border-strong: rgba(0, 0, 0, 0.13);
+    --peboz-ink: #111111;
+    --peboz-ink-fg: #ffffff;
+    --peboz-muted: #666669;
+    --peboz-ok: #1e7a52;
+    --peboz-warn: #a66a15;
+    --peboz-danger: #b8372c;
+    --peboz-elevated-shadow: 0 10px 30px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04);
+
+    /* 上游工作台核心令牌覆盖 */
+    --radius: 0.5rem;
+    --background: #fafafa;
+    --foreground: #111111;
+    --card: #ffffff;
+    --card-foreground: #111111;
+    --popover: rgba(255, 255, 255, 0.96);
+    --popover-foreground: #111111;
+    --primary: #111111;
+    --primary-foreground: #ffffff;
+    --secondary: #f2f2f3;
+    --secondary-foreground: #111111;
+    --muted: #f2f2f3;
+    --muted-foreground: #666669;
+    --accent: #f0f0f2;
+    --accent-foreground: #111111;
+    --destructive: #b8372c;
+    --border: rgba(0, 0, 0, 0.07);
+    --input: rgba(0, 0, 0, 0.11);
+    --ring: rgba(17, 17, 17, 0.28);
+
+    --sidebar: #f5f5f6;
+    --sidebar-foreground: #111111;
+    --sidebar-primary: #111111;
+    --sidebar-primary-foreground: #ffffff;
+    --sidebar-accent: rgba(0, 0, 0, 0.05);
+    --sidebar-accent-foreground: #111111;
+    --sidebar-border: rgba(0, 0, 0, 0.07);
+    --sidebar-ring: rgba(17, 17, 17, 0.24);
+
+    --workbench-button-hover: #262629;
+    --workbench-button-focus: #38383d;
+    --workbench-button-disabled-border: rgba(0, 0, 0, 0.09);
+    --workbench-elevated-panel: rgba(255, 255, 255, 0.93);
+    --workbench-elevated-text: #111111;
+    --workbench-message-success: #1e7a52;
+    --workbench-message-error: #b8372c;
+
+    /* 画布单色精修令牌 */
+    --canvas-canvas-background: #fafafa;
+    --canvas-canvas-dot: rgba(17, 17, 17, 0.16);
+    --canvas-canvas-line: rgba(17, 17, 17, 0.06);
+    --canvas-canvas-selectionStroke: #111111;
+    --canvas-canvas-selectionFill: rgba(17, 17, 17, 0.05);
+    --canvas-node-label: #525257;
+    --canvas-node-fill: #f2f2f3;
+    --canvas-node-panel: #ffffff;
+    --canvas-node-stroke: rgba(0, 0, 0, 0.09);
+    --canvas-node-activeStroke: #111111;
+    --canvas-node-placeholder: #8e8e93;
+    --canvas-node-text: #111111;
+    --canvas-node-muted: #666669;
+    --canvas-node-faint: #a1a1a6;
+    --canvas-toolbar-panel: rgba(255, 255, 255, 0.93);
+    --canvas-toolbar-border: rgba(0, 0, 0, 0.08);
+    --canvas-toolbar-item: #48484d;
+    --canvas-toolbar-itemHover: rgba(0, 0, 0, 0.05);
+    --canvas-toolbar-activeBg: rgba(0, 0, 0, 0.07);
+    --canvas-toolbar-activeText: #111111;
+}
+
+:root.dark[data-peboz-theme="monochrome"] {
+    /* PEBOZ 语义令牌（深色绒面炭黑） */
+    --peboz-bg: #0e0e0f;
+    --peboz-card: #171719;
+    --peboz-surface: #1f1f23;
+    --peboz-surface-hover: #27272c;
+    --peboz-border: rgba(255, 255, 255, 0.08);
+    --peboz-border-strong: rgba(255, 255, 255, 0.14);
+    --peboz-ink: #f5f5f7;
+    --peboz-ink-fg: #0e0e0f;
+    --peboz-muted: #9a9aa0;
+    --peboz-ok: #46b583;
+    --peboz-warn: #d99b43;
+    --peboz-danger: #e06257;
+    --peboz-elevated-shadow: 0 14px 36px rgba(0, 0, 0, 0.45), 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+
+    /* 上游工作台核心令牌覆盖 */
+    --background: #0e0e0f;
+    --foreground: #f5f5f7;
+    --card: #171719;
+    --card-foreground: #f5f5f7;
+    --popover: rgba(23, 23, 26, 0.96);
+    --popover-foreground: #f5f5f7;
+    --primary: #f5f5f7;
+    --primary-foreground: #0e0e0f;
+    --secondary: #1f1f23;
+    --secondary-foreground: #f5f5f7;
+    --muted: #1f1f23;
+    --muted-foreground: #9a9aa0;
+    --accent: #222226;
+    --accent-foreground: #f5f5f7;
+    --destructive: #e06257;
+    --border: rgba(255, 255, 255, 0.08);
+    --input: rgba(255, 255, 255, 0.12);
+    --ring: rgba(245, 245, 247, 0.3);
+
+    --sidebar: #121214;
+    --sidebar-foreground: #f5f5f7;
+    --sidebar-primary: #f5f5f7;
+    --sidebar-primary-foreground: #0e0e0f;
+    --sidebar-accent: rgba(255, 255, 255, 0.07);
+    --sidebar-accent-foreground: #f5f5f7;
+    --sidebar-border: rgba(255, 255, 255, 0.08);
+    --sidebar-ring: rgba(245, 245, 247, 0.25);
+
+    --workbench-button-hover: #e4e4e7;
+    --workbench-button-focus: #d4d4d8;
+    --workbench-button-disabled-border: rgba(255, 255, 255, 0.1);
+    --workbench-elevated-panel: rgba(23, 23, 26, 0.92);
+    --workbench-elevated-text: #f5f5f7;
+    --workbench-message-success: #46b583;
+    --workbench-message-error: #e06257;
+
+    /* 画布单色精修令牌 */
+    --canvas-canvas-background: #0e0e0f;
+    --canvas-canvas-dot: rgba(245, 245, 247, 0.15);
+    --canvas-canvas-line: rgba(245, 245, 247, 0.06);
+    --canvas-canvas-selectionStroke: #f5f5f7;
+    --canvas-canvas-selectionFill: rgba(245, 245, 247, 0.08);
+    --canvas-node-label: #c7c7cc;
+    --canvas-node-fill: #1f1f23;
+    --canvas-node-panel: #171719;
+    --canvas-node-stroke: rgba(255, 255, 255, 0.09);
+    --canvas-node-activeStroke: #f5f5f7;
+    --canvas-node-placeholder: #7c7c82;
+    --canvas-node-text: #f5f5f7;
+    --canvas-node-muted: #9a9aa0;
+    --canvas-node-faint: #636369;
+    --canvas-toolbar-panel: rgba(23, 23, 26, 0.92);
+    --canvas-toolbar-border: rgba(255, 255, 255, 0.09);
+    --canvas-toolbar-item: #b4b4ba;
+    --canvas-toolbar-itemHover: rgba(255, 255, 255, 0.07);
+    --canvas-toolbar-activeBg: rgba(255, 255, 255, 0.11);
+    --canvas-toolbar-activeText: #f5f5f7;
+}
+
+/* 去除 AI 感呼吸渐变标题，恢复克制单色编辑部排版 */
+:root[data-peboz-theme="monochrome"] .ai-title-aurora {
+    background: none;
+    -webkit-background-clip: initial;
+    background-clip: initial;
+    color: var(--foreground);
+    animation: none;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+}
+
+/* 轻度毛玻璃悬浮层与克制投影 */
+:root[data-peboz-theme="monochrome"] .workbench-dialog,
+:root[data-peboz-theme="monochrome"] [data-slot="popover-content"],
+:root[data-peboz-theme="monochrome"] [data-slot="select-content"] {
+    background: var(--workbench-elevated-panel);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-color: var(--peboz-border);
+    box-shadow: var(--peboz-elevated-shadow);
+}
+
+:root[data-peboz-theme="monochrome"] [data-sonner-toaster] > .workbench-message[data-sonner-toast] {
+    border: 1px solid var(--peboz-border);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: var(--peboz-elevated-shadow);
+}
+
+/* 确保根容器在浅色/深色模式下从首帧即对齐 PEBOZ 单色底色 */
+:root[data-peboz-theme="monochrome"] body {
+    background-color: var(--peboz-bg);
+    color: var(--peboz-ink);
+}
+
+/* 金额、时间与统计数字统一等宽对齐 */
+.peboz-nums {
+    font-variant-numeric: tabular-nums;
+}

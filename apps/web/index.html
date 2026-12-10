@@ -1,15 +1,21 @@
 <!doctype html>
-<html lang="zh-CN" class="font-sans">
+<html lang="zh-CN" class="font-sans" data-peboz-theme="monochrome">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="description" content="一个无限画布创作工具" />
+        <meta name="description" content="PEBOZ Studio · 企业级视觉生产中台与无限画布创作工作台" />
         <link rel="icon" href="/logo.svg" />
-        <title>无限画布</title>
+        <title>PEBOZ Studio</title>
         <script>
             try {
-                var s = JSON.parse(localStorage.getItem("infinite-canvas:theme_store") || "{}");
-                var t = s.state && s.state.theme === "light" ? "light" : "dark";
+                var key = "infinite-canvas-v1:theme_store";
+                var raw = localStorage.getItem(key);
+                if (!raw) {
+                    localStorage.setItem(key, JSON.stringify({ state: { baseTheme: "light", selection: null }, version: 1 }));
+                    raw = localStorage.getItem(key);
+                }
+                var s = JSON.parse(raw || "{}");
+                var t = s.state && s.state.baseTheme === "dark" ? "dark" : "light";
                 document.documentElement.classList.toggle("dark", t === "dark");
                 document.documentElement.style.colorScheme = t;
             } catch (e) {}

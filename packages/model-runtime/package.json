@@ -7,7 +7,7 @@
     "./*": "./src/*.ts"
   },
   "dependencies": {
-    "@infinite-canvas/shared": "workspace:*",
+    "@infinite-canvas/shared": "*",
     "axios": "^1.16.0",
     "eventsource-parser": "^3.1.0",
     "marked": "18.1.0",

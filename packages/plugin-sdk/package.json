@@ -32,7 +32,7 @@
     "tsx": "^4.19.0"
   },
   "dependencies": {
-    "@infinite-canvas/shared": "workspace:*",
+    "@infinite-canvas/shared": "*",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "tailwind-merge": "^3.7.0",

@@ -1,4 +1,13 @@
-import { FileText, Images, Maximize2, MessageSquare } from "lucide-react";
+import {
+    FileText,
+    Images,
+    ListChecks,
+    Maximize2,
+    MessageSquare,
+    ShieldCheck,
+    Users,
+    Wallet,
+} from "lucide-react";
 
 export const navigationTools = [
     {
@@ -20,5 +29,25 @@ export const navigationTools = [
         slug: "prompts",
         label: "素材",
         icon: FileText,
+    },
+    {
+        slug: "tasks",
+        label: "任务",
+        icon: ListChecks,
+    },
+    {
+        slug: "wallet",
+        label: "钱包",
+        icon: Wallet,
+    },
+    {
+        slug: "team",
+        label: "团队",
+        icon: Users,
+    },
+    {
+        slug: "admin",
+        label: "管理",
+        icon: ShieldCheck,
     },
 ] as const;

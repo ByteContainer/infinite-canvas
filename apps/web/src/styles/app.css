@@ -1,0 +1,23 @@
+@import "@infinite-canvas/workbench/styles/app.css";
+@import "@peboz/peboz-theme/styles";
+@import "@peboz/enterprise-ui/styles";
+@source "../";
+@source "../../../../packages/enterprise-ui/src";
+
+/* 极窄移动端（< 640px）创作输入框底栏优化：
+   允许底栏自然折为两行，避免模型名称在 390px 屏幕上被挤压成单字。 */
+@media (max-width: 639px) {
+    .peboz-composer-scope .rounded-\[24px\] > .mt-1\.5.flex.items-center {
+        flex-wrap: wrap;
+        row-gap: 0.5rem;
+    }
+
+    .peboz-composer-scope .rounded-\[24px\] > .mt-1\.5.flex.items-center > [data-slot="select-trigger"] {
+        flex: 0 0 auto;
+    }
+
+    .peboz-composer-scope .rounded-\[24px\] > .mt-1\.5.flex.items-center > button.min-w-0.flex-1 {
+        flex: 1 1 11rem;
+        min-width: 11rem;
+    }
+}
